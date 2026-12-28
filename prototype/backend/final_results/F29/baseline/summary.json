@@ -1,0 +1,34 @@
+{
+  "start": "2026-12-28T12:25:06.129Z",
+  "end": "2026-12-28T12:25:33.865Z",
+  "browser": "159.0.4402.78",
+  "version": "baseline",
+  "n": 144,
+  "per": [
+    {
+      "seed": 17,
+      "actions": 4,
+      "retention": 0
+    },
+    {
+      "seed": 43,
+      "actions": 4,
+      "retention": 0
+    },
+    {
+      "seed": 89,
+      "actions": 4,
+      "retention": 0
+    }
+  ],
+  "actions": 4,
+  "restored": 0,
+  "passed": 144,
+  "offline": 144,
+  "overflow": 0,
+  "bytes": 9392,
+  "median": 41,
+  "p95": 58.9,
+  "errors": [],
+  "net": []
+}

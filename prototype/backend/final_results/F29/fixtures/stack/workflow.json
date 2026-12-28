@@ -1,0 +1,933 @@
+{
+  "knowledge": {
+    "points": [
+      {
+        "id": "K01",
+        "name": "栈：后进先出",
+        "key": "栈遵循后进先出。",
+        "trap": "出栈先取栈顶。",
+        "original": "栈遵循后进先出。只能在栈顶插入和删除，最新放进去的元素先出来，例如编辑器撤销最近的一次操作。",
+        "original_trap": "出栈先取栈顶。不能把先进入的栈底元素当成第一个可以取出的元素。",
+        "source": "数据结构_栈与队列.md",
+        "line": 3,
+        "quiz": {
+          "question": "1、2、3 依次入栈再全部出栈，顺序是？",
+          "options": [
+            "123",
+            "321",
+            "132",
+            "312"
+          ],
+          "answer": 1,
+          "explanation": "3 在栈顶，先取 3，再取 2 和 1。"
+        },
+        "alternate": null,
+        "objective": "",
+        "example": "",
+        "voice": "",
+        "reveal": "",
+        "diagram": "book",
+        "short": "栈遵循后进先出。",
+        "hint": "出栈先取栈顶。"
+      },
+      {
+        "id": "K02",
+        "name": "队列：先进先出",
+        "key": "队列遵循先进先出。",
+        "trap": "先取队头。",
+        "original": "队列遵循先进先出。新元素从队尾进入，等待时间最长的元素从队头离开，类似窗口排队。",
+        "original_trap": "先取队头。新到的元素排在队尾，不应跳过队头已有的元素。",
+        "source": "数据结构_栈与队列.md",
+        "line": 8,
+        "quiz": {
+          "question": "甲、乙、丙依次排队，谁先出队？",
+          "options": [
+            "甲",
+            "乙",
+            "丙",
+            "不确定"
+          ],
+          "answer": 0,
+          "explanation": "甲最早进入，位于队头。"
+        },
+        "alternate": null,
+        "objective": "",
+        "example": "",
+        "voice": "",
+        "reveal": "",
+        "diagram": "book",
+        "short": "队列遵循先进先出。",
+        "hint": "先取队头。"
+      },
+      {
+        "id": "K03",
+        "name": "栈顶操作",
+        "key": "读栈顶不移除元素。",
+        "trap": "查看后长度不变。",
+        "original": "读栈顶不移除元素。查看栈顶可以了解下一个出栈的元素，只有执行弹出才会同时删除。",
+        "original_trap": "查看后长度不变。不可把查看、弹出两种操作的效果混在一起。",
+        "source": "数据结构_栈与队列.md",
+        "line": 13,
+        "quiz": {
+          "question": "栈中有三个元素，只查看栈顶后剩几个？",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "answer": 3,
+          "explanation": "只读操作不会减少元素数目。"
+        },
+        "alternate": null,
+        "objective": "",
+        "example": "",
+        "voice": "",
+        "reveal": "",
+        "diagram": "book",
+        "short": "读栈顶不移除元素。",
+        "hint": "查看后长度不变。"
+      },
+      {
+        "id": "K04",
+        "name": "循环队列",
+        "key": "循环队列的下标可回绕。",
+        "trap": "下标从零开始。",
+        "original": "循环队列的下标可回绕。长度为 m 的数组下标从零开始，尾指针递增时可对数组长度取余。",
+        "original_trap": "下标从零开始。数组最后一个位置的下一位置是零，不是数组长度。",
+        "source": "数据结构_栈与队列.md",
+        "line": 18,
+        "quiz": {
+          "question": "数组长度为 5，下标 4 的下一位置是？",
+          "options": [
+            "4",
+            "5",
+            "0",
+            "1"
+          ],
+          "answer": 2,
+          "explanation": "四加一对五取余等于零。"
+        },
+        "alternate": null,
+        "objective": "",
+        "example": "",
+        "voice": "",
+        "reveal": "",
+        "diagram": "book",
+        "short": "循环队列的下标可回绕。",
+        "hint": "下标从零开始。"
+      }
+    ],
+    "problems": []
+  },
+  "storyboard": [
+    {
+      "kind": "title",
+      "point": "",
+      "intent": "建立本节目标",
+      "seconds": 4,
+      "frames": 120,
+      "chars": 11,
+      "cps": 2.75,
+      "text": [
+        "数据结构 · 栈与队列"
+      ],
+      "start": 0
+    },
+    {
+      "kind": "concept",
+      "point": "K01",
+      "intent": "理解原理并辨别误区",
+      "seconds": 7,
+      "frames": 210,
+      "chars": 15,
+      "cps": 2.143,
+      "text": [
+        "",
+        "栈遵循后进先出。",
+        "出栈先取栈顶。",
+        ""
+      ],
+      "start": 120
+    },
+    {
+      "kind": "quiz",
+      "point": "K01",
+      "intent": "先独立作答，再核对依据",
+      "seconds": 10,
+      "frames": 300,
+      "chars": 52,
+      "cps": 5.2,
+      "text": [
+        "1、2、3 依次入栈再全部出栈，顺序是？",
+        "123",
+        "321",
+        "132",
+        "312",
+        "3 在栈顶，先取 3，再取 2 和 1。"
+      ],
+      "start": 330
+    },
+    {
+      "kind": "concept",
+      "point": "K02",
+      "intent": "理解原理并辨别误区",
+      "seconds": 7,
+      "frames": 210,
+      "chars": 14,
+      "cps": 2.0,
+      "text": [
+        "",
+        "队列遵循先进先出。",
+        "先取队头。",
+        ""
+      ],
+      "start": 630
+    },
+    {
+      "kind": "quiz",
+      "point": "K02",
+      "intent": "先独立作答，再核对依据",
+      "seconds": 10,
+      "frames": 300,
+      "chars": 32,
+      "cps": 3.2,
+      "text": [
+        "甲、乙、丙依次排队，谁先出队？",
+        "甲",
+        "乙",
+        "丙",
+        "不确定",
+        "甲最早进入，位于队头。"
+      ],
+      "start": 840
+    },
+    {
+      "kind": "concept",
+      "point": "K03",
+      "intent": "理解原理并辨别误区",
+      "seconds": 7,
+      "frames": 210,
+      "chars": 17,
+      "cps": 2.429,
+      "text": [
+        "",
+        "读栈顶不移除元素。",
+        "查看后长度不变。",
+        ""
+      ],
+      "start": 1140
+    },
+    {
+      "kind": "quiz",
+      "point": "K03",
+      "intent": "先独立作答，再核对依据",
+      "seconds": 10,
+      "frames": 300,
+      "chars": 35,
+      "cps": 3.5,
+      "text": [
+        "栈中有三个元素，只查看栈顶后剩几个？",
+        "0",
+        "1",
+        "2",
+        "3",
+        "只读操作不会减少元素数目。"
+      ],
+      "start": 1350
+    },
+    {
+      "kind": "concept",
+      "point": "K04",
+      "intent": "理解原理并辨别误区",
+      "seconds": 7,
+      "frames": 210,
+      "chars": 18,
+      "cps": 2.571,
+      "text": [
+        "",
+        "循环队列的下标可回绕。",
+        "下标从零开始。",
+        ""
+      ],
+      "start": 1650
+    },
+    {
+      "kind": "quiz",
+      "point": "K04",
+      "intent": "先独立作答，再核对依据",
+      "seconds": 10,
+      "frames": 300,
+      "chars": 35,
+      "cps": 3.5,
+      "text": [
+        "数组长度为 5，下标 4 的下一位置是？",
+        "4",
+        "5",
+        "0",
+        "1",
+        "四加一对五取余等于零。"
+      ],
+      "start": 1860
+    },
+    {
+      "kind": "end",
+      "point": "",
+      "intent": "串联本节知识点",
+      "seconds": 5,
+      "frames": 150,
+      "chars": 21,
+      "cps": 4.2,
+      "text": [
+        "栈：后进先出",
+        "队列：先进先出",
+        "栈顶操作",
+        "循环队列"
+      ],
+      "start": 2160
+    }
+  ],
+  "video": {
+    "title": "数据结构 · 栈与队列",
+    "style": "standard",
+    "theme": "aurora",
+    "fps": 30,
+    "frames": 2310,
+    "est_seconds": 77,
+    "nodes": [
+      {
+        "id": "K01",
+        "name": "栈：后进先出",
+        "key": "栈遵循后进先出。",
+        "trap": "出栈先取栈顶。",
+        "original": "栈遵循后进先出。只能在栈顶插入和删除，最新放进去的元素先出来，例如编辑器撤销最近的一次操作。",
+        "original_trap": "出栈先取栈顶。不能把先进入的栈底元素当成第一个可以取出的元素。",
+        "source": "数据结构_栈与队列.md",
+        "line": 3,
+        "quiz": {
+          "question": "1、2、3 依次入栈再全部出栈，顺序是？",
+          "options": [
+            "123",
+            "321",
+            "132",
+            "312"
+          ],
+          "answer": 1,
+          "explanation": "3 在栈顶，先取 3，再取 2 和 1。"
+        },
+        "alternate": null,
+        "objective": "",
+        "example": "",
+        "voice": "",
+        "reveal": "",
+        "diagram": "book",
+        "short": "栈遵循后进先出。",
+        "hint": "出栈先取栈顶。"
+      },
+      {
+        "id": "K02",
+        "name": "队列：先进先出",
+        "key": "队列遵循先进先出。",
+        "trap": "先取队头。",
+        "original": "队列遵循先进先出。新元素从队尾进入，等待时间最长的元素从队头离开，类似窗口排队。",
+        "original_trap": "先取队头。新到的元素排在队尾，不应跳过队头已有的元素。",
+        "source": "数据结构_栈与队列.md",
+        "line": 8,
+        "quiz": {
+          "question": "甲、乙、丙依次排队，谁先出队？",
+          "options": [
+            "甲",
+            "乙",
+            "丙",
+            "不确定"
+          ],
+          "answer": 0,
+          "explanation": "甲最早进入，位于队头。"
+        },
+        "alternate": null,
+        "objective": "",
+        "example": "",
+        "voice": "",
+        "reveal": "",
+        "diagram": "book",
+        "short": "队列遵循先进先出。",
+        "hint": "先取队头。"
+      },
+      {
+        "id": "K03",
+        "name": "栈顶操作",
+        "key": "读栈顶不移除元素。",
+        "trap": "查看后长度不变。",
+        "original": "读栈顶不移除元素。查看栈顶可以了解下一个出栈的元素，只有执行弹出才会同时删除。",
+        "original_trap": "查看后长度不变。不可把查看、弹出两种操作的效果混在一起。",
+        "source": "数据结构_栈与队列.md",
+        "line": 13,
+        "quiz": {
+          "question": "栈中有三个元素，只查看栈顶后剩几个？",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "answer": 3,
+          "explanation": "只读操作不会减少元素数目。"
+        },
+        "alternate": null,
+        "objective": "",
+        "example": "",
+        "voice": "",
+        "reveal": "",
+        "diagram": "book",
+        "short": "读栈顶不移除元素。",
+        "hint": "查看后长度不变。"
+      },
+      {
+        "id": "K04",
+        "name": "循环队列",
+        "key": "循环队列的下标可回绕。",
+        "trap": "下标从零开始。",
+        "original": "循环队列的下标可回绕。长度为 m 的数组下标从零开始，尾指针递增时可对数组长度取余。",
+        "original_trap": "下标从零开始。数组最后一个位置的下一位置是零，不是数组长度。",
+        "source": "数据结构_栈与队列.md",
+        "line": 18,
+        "quiz": {
+          "question": "数组长度为 5，下标 4 的下一位置是？",
+          "options": [
+            "4",
+            "5",
+            "0",
+            "1"
+          ],
+          "answer": 2,
+          "explanation": "四加一对五取余等于零。"
+        },
+        "alternate": null,
+        "objective": "",
+        "example": "",
+        "voice": "",
+        "reveal": "",
+        "diagram": "book",
+        "short": "循环队列的下标可回绕。",
+        "hint": "下标从零开始。"
+      }
+    ],
+    "scenes": [
+      {
+        "kind": "title",
+        "point": "",
+        "intent": "建立本节目标",
+        "seconds": 4,
+        "frames": 120,
+        "chars": 11,
+        "cps": 2.75,
+        "text": [
+          "数据结构 · 栈与队列"
+        ],
+        "start": 0
+      },
+      {
+        "kind": "concept",
+        "point": "K01",
+        "intent": "理解原理并辨别误区",
+        "seconds": 7,
+        "frames": 210,
+        "chars": 15,
+        "cps": 2.143,
+        "text": [
+          "",
+          "栈遵循后进先出。",
+          "出栈先取栈顶。",
+          ""
+        ],
+        "start": 120
+      },
+      {
+        "kind": "quiz",
+        "point": "K01",
+        "intent": "先独立作答，再核对依据",
+        "seconds": 10,
+        "frames": 300,
+        "chars": 52,
+        "cps": 5.2,
+        "text": [
+          "1、2、3 依次入栈再全部出栈，顺序是？",
+          "123",
+          "321",
+          "132",
+          "312",
+          "3 在栈顶，先取 3，再取 2 和 1。"
+        ],
+        "start": 330
+      },
+      {
+        "kind": "concept",
+        "point": "K02",
+        "intent": "理解原理并辨别误区",
+        "seconds": 7,
+        "frames": 210,
+        "chars": 14,
+        "cps": 2.0,
+        "text": [
+          "",
+          "队列遵循先进先出。",
+          "先取队头。",
+          ""
+        ],
+        "start": 630
+      },
+      {
+        "kind": "quiz",
+        "point": "K02",
+        "intent": "先独立作答，再核对依据",
+        "seconds": 10,
+        "frames": 300,
+        "chars": 32,
+        "cps": 3.2,
+        "text": [
+          "甲、乙、丙依次排队，谁先出队？",
+          "甲",
+          "乙",
+          "丙",
+          "不确定",
+          "甲最早进入，位于队头。"
+        ],
+        "start": 840
+      },
+      {
+        "kind": "concept",
+        "point": "K03",
+        "intent": "理解原理并辨别误区",
+        "seconds": 7,
+        "frames": 210,
+        "chars": 17,
+        "cps": 2.429,
+        "text": [
+          "",
+          "读栈顶不移除元素。",
+          "查看后长度不变。",
+          ""
+        ],
+        "start": 1140
+      },
+      {
+        "kind": "quiz",
+        "point": "K03",
+        "intent": "先独立作答，再核对依据",
+        "seconds": 10,
+        "frames": 300,
+        "chars": 35,
+        "cps": 3.5,
+        "text": [
+          "栈中有三个元素，只查看栈顶后剩几个？",
+          "0",
+          "1",
+          "2",
+          "3",
+          "只读操作不会减少元素数目。"
+        ],
+        "start": 1350
+      },
+      {
+        "kind": "concept",
+        "point": "K04",
+        "intent": "理解原理并辨别误区",
+        "seconds": 7,
+        "frames": 210,
+        "chars": 18,
+        "cps": 2.571,
+        "text": [
+          "",
+          "循环队列的下标可回绕。",
+          "下标从零开始。",
+          ""
+        ],
+        "start": 1650
+      },
+      {
+        "kind": "quiz",
+        "point": "K04",
+        "intent": "先独立作答，再核对依据",
+        "seconds": 10,
+        "frames": 300,
+        "chars": 35,
+        "cps": 3.5,
+        "text": [
+          "数组长度为 5，下标 4 的下一位置是？",
+          "4",
+          "5",
+          "0",
+          "1",
+          "四加一对五取余等于零。"
+        ],
+        "start": 1860
+      },
+      {
+        "kind": "end",
+        "point": "",
+        "intent": "串联本节知识点",
+        "seconds": 5,
+        "frames": 150,
+        "chars": 21,
+        "cps": 4.2,
+        "text": [
+          "栈：后进先出",
+          "队列：先进先出",
+          "栈顶操作",
+          "循环队列"
+        ],
+        "start": 2160
+      }
+    ],
+    "animated": true
+  },
+  "game": {
+    "type": "quiz_rush",
+    "skin": "aurora",
+    "mechanics": "连击与错题再练",
+    "levels": [
+      {
+        "id": "K01",
+        "name": "栈：后进先出",
+        "question": "1、2、3 依次入栈再全部出栈，顺序是？",
+        "options": [
+          "123",
+          "321",
+          "132",
+          "312"
+        ],
+        "answer": 1,
+        "explanation": "3 在栈顶，先取 3，再取 2 和 1。",
+        "retry": null
+      },
+      {
+        "id": "K02",
+        "name": "队列：先进先出",
+        "question": "甲、乙、丙依次排队，谁先出队？",
+        "options": [
+          "甲",
+          "乙",
+          "丙",
+          "不确定"
+        ],
+        "answer": 0,
+        "explanation": "甲最早进入，位于队头。",
+        "retry": null
+      },
+      {
+        "id": "K03",
+        "name": "栈顶操作",
+        "question": "栈中有三个元素，只查看栈顶后剩几个？",
+        "options": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 3,
+        "explanation": "只读操作不会减少元素数目。",
+        "retry": null
+      },
+      {
+        "id": "K04",
+        "name": "循环队列",
+        "question": "数组长度为 5，下标 4 的下一位置是？",
+        "options": [
+          "4",
+          "5",
+          "0",
+          "1"
+        ],
+        "answer": 2,
+        "explanation": "四加一对五取余等于零。",
+        "retry": null
+      }
+    ],
+    "count": 4,
+    "generated_by": "template",
+    "fallback": false,
+    "reason": "",
+    "enhanced": true,
+    "game_id": "56defeef04",
+    "bytes": 8893,
+    "inline_scripts": 1,
+    "external_refs": 0,
+    "answer_in_html": true,
+    "build_ms": 1.5339
+  },
+  "qa": {
+    "checks": [
+      {
+        "id": "coverage",
+        "status": "pass",
+        "actual": 4,
+        "hint": ""
+      },
+      {
+        "id": "fidelity",
+        "status": "pass",
+        "actual": [],
+        "hint": ""
+      },
+      {
+        "id": "reading_speed",
+        "status": "pass",
+        "actual": 2.571,
+        "hint": ""
+      },
+      {
+        "id": "quiz_validity",
+        "status": "pass",
+        "actual": 1.0,
+        "hint": ""
+      },
+      {
+        "id": "duration_budget",
+        "status": "pass",
+        "actual": 77,
+        "hint": ""
+      },
+      {
+        "id": "game_usable",
+        "status": "pass",
+        "actual": 4,
+        "hint": ""
+      },
+      {
+        "id": "extract_problems",
+        "status": "pass",
+        "actual": [],
+        "hint": ""
+      },
+      {
+        "id": "option_unique",
+        "status": "pass",
+        "actual": [],
+        "hint": ""
+      },
+      {
+        "id": "term_guard",
+        "status": "pass",
+        "actual": [],
+        "hint": ""
+      },
+      {
+        "id": "same_scope",
+        "status": "pass",
+        "actual": [
+          "K01",
+          "K02",
+          "K03",
+          "K04"
+        ],
+        "hint": ""
+      }
+    ],
+    "warned": 0,
+    "failed": 0,
+    "score": 100
+  },
+  "history": [
+    {
+      "round": 0,
+      "score": 95,
+      "checks": [
+        {
+          "id": "coverage",
+          "status": "pass",
+          "actual": 4,
+          "hint": ""
+        },
+        {
+          "id": "fidelity",
+          "status": "pass",
+          "actual": [],
+          "hint": ""
+        },
+        {
+          "id": "reading_speed",
+          "status": "warn",
+          "actual": 11.0,
+          "hint": "改用短讲解并保留误区"
+        },
+        {
+          "id": "quiz_validity",
+          "status": "pass",
+          "actual": 1.0,
+          "hint": ""
+        },
+        {
+          "id": "duration_budget",
+          "status": "pass",
+          "actual": 77,
+          "hint": ""
+        },
+        {
+          "id": "game_usable",
+          "status": "pass",
+          "actual": 4,
+          "hint": ""
+        },
+        {
+          "id": "extract_problems",
+          "status": "pass",
+          "actual": [],
+          "hint": ""
+        },
+        {
+          "id": "option_unique",
+          "status": "pass",
+          "actual": [],
+          "hint": ""
+        },
+        {
+          "id": "term_guard",
+          "status": "pass",
+          "actual": [],
+          "hint": ""
+        },
+        {
+          "id": "same_scope",
+          "status": "pass",
+          "actual": [
+            "K01",
+            "K02",
+            "K03",
+            "K04"
+          ],
+          "hint": ""
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "score": 100,
+      "checks": [
+        {
+          "id": "coverage",
+          "status": "pass",
+          "actual": 4,
+          "hint": ""
+        },
+        {
+          "id": "fidelity",
+          "status": "pass",
+          "actual": [],
+          "hint": ""
+        },
+        {
+          "id": "reading_speed",
+          "status": "pass",
+          "actual": 2.571,
+          "hint": ""
+        },
+        {
+          "id": "quiz_validity",
+          "status": "pass",
+          "actual": 1.0,
+          "hint": ""
+        },
+        {
+          "id": "duration_budget",
+          "status": "pass",
+          "actual": 77,
+          "hint": ""
+        },
+        {
+          "id": "game_usable",
+          "status": "pass",
+          "actual": 4,
+          "hint": ""
+        },
+        {
+          "id": "extract_problems",
+          "status": "pass",
+          "actual": [],
+          "hint": ""
+        },
+        {
+          "id": "option_unique",
+          "status": "pass",
+          "actual": [],
+          "hint": ""
+        },
+        {
+          "id": "term_guard",
+          "status": "pass",
+          "actual": [],
+          "hint": ""
+        },
+        {
+          "id": "same_scope",
+          "status": "pass",
+          "actual": [
+            "K01",
+            "K02",
+            "K03",
+            "K04"
+          ],
+          "hint": ""
+        }
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "name": "parse",
+      "ms": 0.5128
+    },
+    {
+      "name": "extract",
+      "ms": 0.0972
+    },
+    {
+      "name": "storyboard",
+      "ms": 0.0473
+    },
+    {
+      "name": "video_script",
+      "ms": 0.0048
+    },
+    {
+      "name": "game_script",
+      "ms": 0.1027
+    },
+    {
+      "name": "quality_gate",
+      "ms": 0.0739
+    },
+    {
+      "name": "repair",
+      "ms": 0.0081
+    },
+    {
+      "name": "storyboard",
+      "ms": 0.0427
+    },
+    {
+      "name": "video_script",
+      "ms": 0.004
+    },
+    {
+      "name": "game_script",
+      "ms": 0.0393
+    },
+    {
+      "name": "quality_gate",
+      "ms": 0.0564
+    }
+  ],
+  "total_ms": 0.9892,
+  "options": {
+    "generator": "template",
+    "baseline": false,
+    "style": "standard",
+    "theme": "aurora",
+    "skin": "aurora",
+    "budget": 180,
+    "short": false,
+    "source": [
+      "数据结构_栈与队列.md"
+    ]
+  }
+}
