@@ -20,7 +20,7 @@
 
 ## 版本与下载
 
-- 默认分支为 \`final/2025311087-F29\`。[基线 main](https://github.com/m-ying47/qisi-f29/tree/main) 和 [改动对比](https://github.com/m-ying47/qisi-f29/compare/main...final/2025311087-F29) 可直接查看。
+- 默认分支为 `final/2025311087-F29`。[基线 main](https://github.com/m-ying47/qisi-f29/tree/main) 和 [改动对比](https://github.com/m-ying47/qisi-f29/compare/main...final/2025311087-F29) 可直接查看。
 - [完整提交历史](https://github.com/m-ying47/qisi-f29/commits/final/2025311087-F29)　·　[选题卡](docs/final/F29_选题卡.md)　·　[演示提纲](docs/final/F29_现场演示.md)
 - [实验四和期末项目合并下载](https://github.com/m-ying47/qisi-lab4/releases/download/v1.0/coursework-all.zip)
 
