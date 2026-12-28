@@ -153,6 +153,11 @@ class Handler(BaseHTTPRequestHandler):
             if path.startswith("/api/report/"):
                 with closing(sqlite3.connect(DB)) as db:
                     return self.send(report(db, path[len("/api/report/"):]))
+            if path in ("/lesson", "/lesson/"):
+                lesson=ROOT / "courseware_interactive.html"
+                if not lesson.is_file():
+                    raise RequestError(404, "先生成互动课件")
+                return self.send(lesson.read_bytes(), "text/html; charset=utf-8")
             if path in ("/", "/app"):
                 self.send_response(302)
                 self.send_header("Location", "/app/")

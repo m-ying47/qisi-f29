@@ -87,7 +87,7 @@ function App() {
   return <>
     <header><div className="wrap bar">
       <img width="40" height="40" alt="" src="/app/icons/icon-192.png"/>
-      <h1>启思</h1><span className="tag">个人学习智能体</span>
+      <h1>启思</h1><span className="tag">个人学习智能体</span><a href="/lesson/" target="_blank" rel="noopener" className="lessonLink">摄影微课 ↗</a>
       {standalone && <span id="standalone">独立窗口</span>}
       <div className="spacer"/>
       {install && <button onClick={install}>安装应用</button>}
