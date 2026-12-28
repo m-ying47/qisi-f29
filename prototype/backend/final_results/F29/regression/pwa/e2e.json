@@ -1,0 +1,248 @@
+{
+  "time": "2026-12-28T12:31:27.475Z",
+  "url": "http://127.0.0.1:8000/app/",
+  "rounds": [
+    {
+      "before": {
+        "node_id": "convergence_test",
+        "title": "收敛判别法",
+        "events": 0,
+        "correct": 0,
+        "mastery": 0
+      },
+      "item": {
+        "client_id": "u_1004_1798461090413_3fb22a48-bd0",
+        "learner_id": "u_1004",
+        "node_id": "convergence_test",
+        "index": 0,
+        "answer": 2,
+        "ts": 1798461090413,
+        "status": "pending",
+        "attempts": 0
+      },
+      "offline": {
+        "node_id": "convergence_test",
+        "title": "收敛判别法",
+        "events": 0,
+        "correct": 0,
+        "mastery": 0
+      },
+      "first": {
+        "client_id": "u_1004_1798461090413_3fb22a48-bd0",
+        "duplicate": false,
+        "correct": true,
+        "explanation": "∑ 1/n² 是 p = 2 的 p 级数，满足 p > 1，因此收敛。",
+        "mastery": 1,
+        "events": 1
+      },
+      "after": {
+        "node_id": "convergence_test",
+        "title": "收敛判别法",
+        "events": 1,
+        "correct": 1,
+        "mastery": 1
+      },
+      "left": [],
+      "replay": {
+        "http": 200,
+        "client_id": "u_1004_1798461090413_3fb22a48-bd0",
+        "duplicate": true,
+        "correct": true,
+        "explanation": "∑ 1/n² 是 p = 2 的 p 级数，满足 p > 1，因此收敛。",
+        "mastery": 1,
+        "events": 1
+      },
+      "afterReplay": {
+        "node_id": "convergence_test",
+        "title": "收敛判别法",
+        "events": 1,
+        "correct": 1,
+        "mastery": 1
+      }
+    },
+    {
+      "before": {
+        "node_id": "convergence_test",
+        "title": "收敛判别法",
+        "events": 1,
+        "correct": 1,
+        "mastery": 1
+      },
+      "item": {
+        "client_id": "u_1004_1798461091024_17e13a72-23d",
+        "learner_id": "u_1004",
+        "node_id": "convergence_test",
+        "index": 1,
+        "answer": 0,
+        "ts": 1798461091024,
+        "status": "pending",
+        "attempts": 0
+      },
+      "offline": {
+        "node_id": "convergence_test",
+        "title": "收敛判别法",
+        "events": 1,
+        "correct": 1,
+        "mastery": 1
+      },
+      "first": {
+        "client_id": "u_1004_1798461091024_17e13a72-23d",
+        "duplicate": false,
+        "correct": false,
+        "explanation": "调和级数与 ∑ 1/n² 的比值极限均为 1，但前者发散，后者收敛。",
+        "mastery": 0.5,
+        "events": 2
+      },
+      "after": {
+        "node_id": "convergence_test",
+        "title": "收敛判别法",
+        "events": 2,
+        "correct": 1,
+        "mastery": 0.5
+      },
+      "left": [],
+      "replay": {
+        "http": 200,
+        "client_id": "u_1004_1798461091024_17e13a72-23d",
+        "duplicate": true,
+        "correct": false,
+        "explanation": "调和级数与 ∑ 1/n² 的比值极限均为 1，但前者发散，后者收敛。",
+        "mastery": 0.5,
+        "events": 2
+      },
+      "afterReplay": {
+        "node_id": "convergence_test",
+        "title": "收敛判别法",
+        "events": 2,
+        "correct": 1,
+        "mastery": 0.5
+      }
+    },
+    {
+      "before": {
+        "node_id": "convergence_test",
+        "title": "收敛判别法",
+        "events": 2,
+        "correct": 1,
+        "mastery": 0.5
+      },
+      "item": {
+        "client_id": "u_1004_1798461091261_1783369a-ee7",
+        "learner_id": "u_1004",
+        "node_id": "convergence_test",
+        "index": 0,
+        "answer": 2,
+        "ts": 1798461091261,
+        "status": "pending",
+        "attempts": 0
+      },
+      "offline": {
+        "node_id": "convergence_test",
+        "title": "收敛判别法",
+        "events": 2,
+        "correct": 1,
+        "mastery": 0.5
+      },
+      "first": {
+        "client_id": "u_1004_1798461091261_1783369a-ee7",
+        "duplicate": false,
+        "correct": true,
+        "explanation": "∑ 1/n² 是 p = 2 的 p 级数，满足 p > 1，因此收敛。",
+        "mastery": 0.6666666666666666,
+        "events": 3
+      },
+      "after": {
+        "node_id": "convergence_test",
+        "title": "收敛判别法",
+        "events": 3,
+        "correct": 2,
+        "mastery": 0.6666666666666666
+      },
+      "left": [],
+      "replay": {
+        "http": 200,
+        "client_id": "u_1004_1798461091261_1783369a-ee7",
+        "duplicate": true,
+        "correct": true,
+        "explanation": "∑ 1/n² 是 p = 2 的 p 级数，满足 p > 1，因此收敛。",
+        "mastery": 0.6666666666666666,
+        "events": 3
+      },
+      "afterReplay": {
+        "node_id": "convergence_test",
+        "title": "收敛判别法",
+        "events": 3,
+        "correct": 2,
+        "mastery": 0.6666666666666666
+      }
+    }
+  ],
+  "browser": "159.0.4402.78",
+  "initial": {
+    "secure": true,
+    "script": "http://127.0.0.1:8000/app/sw.js",
+    "state": "activated",
+    "entries": {
+      "qisi-app-v7": [
+        "/app/",
+        "/app/assets/index-CWnnDS5Y.css",
+        "/app/assets/index-uCuLaPp_.js",
+        "/app/icons/icon-180.png",
+        "/app/icons/icon-192.png",
+        "/app/icons/icon-512.png",
+        "/app/manifest.webmanifest"
+      ]
+    },
+    "version": "启思 · v7　 支持离线暂存与自动同步"
+  },
+  "context": "Isolated incognito context for queue tests only. See install.json for regular-profile install results.",
+  "offlineReload": {
+    "alert": "无法连接后端服务。应用壳可用，学习路径和题目需联网加载。重试",
+    "panels": 3
+  },
+  "failed": [
+    {
+      "client_id": "bad_1798461090413",
+      "learner_id": "u_1004",
+      "node_id": "series_convergence",
+      "index": 0,
+      "answer": 2,
+      "ts": 1798461090413,
+      "status": "failed",
+      "attempts": 1,
+      "error": "404 未知知识点"
+    }
+  ],
+  "afterRetry": [
+    {
+      "client_id": "bad_1798461090413",
+      "learner_id": "u_1004",
+      "node_id": "series_convergence",
+      "index": 0,
+      "answer": 2,
+      "ts": 1798461090413,
+      "status": "failed",
+      "attempts": 1,
+      "error": "404 未知知识点"
+    }
+  ],
+  "unregistered": true,
+  "reregistered": {
+    "secure": true,
+    "script": "http://127.0.0.1:8000/app/sw.js",
+    "state": "activated",
+    "entries": {
+      "qisi-app-v7": [
+        "/app/",
+        "/app/assets/index-CWnnDS5Y.css",
+        "/app/assets/index-uCuLaPp_.js",
+        "/app/icons/icon-180.png",
+        "/app/icons/icon-192.png",
+        "/app/icons/icon-512.png",
+        "/app/manifest.webmanifest"
+      ]
+    },
+    "version": "启思 · v7　 支持离线暂存与自动同步"
+  },
+  "pass": true
+}

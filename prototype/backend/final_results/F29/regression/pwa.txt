@@ -1,0 +1,21 @@
+initial {
+  secure: true,
+  script: 'http://127.0.0.1:8000/app/sw.js',
+  state: 'activated',
+  entries: {
+    'qisi-app-v7': [
+      '/app/',
+      '/app/assets/index-CWnnDS5Y.css',
+      '/app/assets/index-uCuLaPp_.js',
+      '/app/icons/icon-180.png',
+      '/app/icons/icon-192.png',
+      '/app/icons/icon-512.png',
+      '/app/manifest.webmanifest'
+    ]
+  },
+  version: '启思 · v7　 支持离线暂存与自动同步'
+}
+1 0 1 true
+2 1 2 true
+3 2 3 true
+PASS

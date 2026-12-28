@@ -1,0 +1,11 @@
+test_bad_node_404_and_missing_index_422 (__main__.LabServiceTest.test_bad_node_404_and_missing_index_422) ... ok
+test_concurrent_idempotency (__main__.LabServiceTest.test_concurrent_idempotency) ... ok
+test_payload_conflict_409 (__main__.LabServiceTest.test_payload_conflict_409) ... ok
+test_quiz_report_and_learner_isolation (__main__.LabServiceTest.test_quiz_report_and_learner_isolation) ... ok
+test_transaction_rollback (__main__.LabServiceTest.test_transaction_rollback) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.556s
+
+OK
+parallel=6 client_id=u_test_1_x duplicate=true:5 events=1 dedup=1
