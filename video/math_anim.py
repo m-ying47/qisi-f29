@@ -1,7 +1,8 @@
 """数理动画路线：在固定焦距下，以 r = f / (2N) 绘制孔径变化。"""
 from pathlib import Path
 from PIL import Image,ImageDraw,ImageFont
-from render import read,save,binary
+from render import read,save
+from imageio_ffmpeg import get_ffmpeg_exe
 import os,subprocess,sys,math,time,functools
 folder=Path(sys.argv[1]).resolve()
 p=read(folder/'new/props.json')['nodes'][0];q=p['quiz']
@@ -41,7 +42,7 @@ def frame(i):
     return im
 for i in [0,230,481]:frame(i).save(out/f'frame{i}.png')
 setup=time.perf_counter()-start
-proc=subprocess.Popen([binary('ffmpeg'),'-hide_banner','-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1280x720','-r','30','-i','-','-an','-vcodec','libx264','-threads','4','-pix_fmt','yuv420p','-crf','19','-movflags','+faststart',out/'video.mp4'],stdin=subprocess.PIPE)
+proc=subprocess.Popen([get_ffmpeg_exe(),'-hide_banner','-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1280x720','-r','30','-i','-','-an','-vcodec','libx264','-threads','4','-pix_fmt','yuv420p','-crf','19','-movflags','+faststart',out/'video.mp4'],stdin=subprocess.PIPE)
 for i in range(600):proc.stdin.write(frame(i).tobytes())
 proc.stdin.close()
 assert proc.wait()==0
