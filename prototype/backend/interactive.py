@@ -16,7 +16,7 @@ def build_interactive_html(plan,jump=True,persist=True):
 def add_interactive(plan,out):
     t=time.perf_counter()
     text=build_interactive_html(plan);path=Path(out)/'courseware_interactive.html'
-    path.write_bytes(text.encode('utf8'))
+    path.write_text(text,encoding='utf8')
     plan['interactive']=dict(file=path.name,bytes=path.stat().st_size,points=len(plan['knowledge']['points']))
     plan['stages'].append(dict(name='interactive',ms=round((time.perf_counter()-t)*1000,4)))
     plan['total_ms']=round(sum(x['ms'] for x in plan['stages']),4)

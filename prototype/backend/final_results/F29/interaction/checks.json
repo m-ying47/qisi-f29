@@ -1,0 +1,18 @@
+{
+  "browser": "159.0.4402.78",
+  "checks": [
+    "offline",
+    "expand",
+    "slider",
+    "explanation",
+    "drag",
+    "persist reorder & wrong",
+    "retry without changing first",
+    "mobile reorder",
+    "first attempt counts",
+    "export JSON",
+    "reset",
+    "no script errors"
+  ],
+  "errors": []
+}
