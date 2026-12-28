@@ -1,0 +1,47 @@
+{
+  "id": "/app/",
+  "name": "启思 · 个人学习智能体",
+  "short_name": "启思",
+  "lang": "zh-CN",
+  "start_url": "/app/",
+  "scope": "/app/",
+  "display": "standalone",
+  "background_color": "#f3f6f5",
+  "theme_color": "#163c39",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "icons/wide.png",
+      "sizes": "1250x745",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "高等数学 · 级数练习"
+    },
+    {
+      "src": "icons/narrow.png",
+      "sizes": "430x890",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "高等数学 · 级数练习"
+    }
+  ],
+  "description": "学习无穷级数，记录答题进度，断网时也能暂存作答。"
+}

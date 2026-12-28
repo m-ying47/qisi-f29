@@ -1,0 +1,16 @@
+node_modules/
+__pycache__/
+*.sqlite*
+.env
+*.p12
+*.key
+*.pem
+*.jks
+*.cer
+*.p7b
+runs/
+recheck/
+**/.cache/
+video/dist/
+video/out/
+**/test-results/
