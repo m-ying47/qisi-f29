@@ -1,0 +1,1063 @@
+{
+  "knowledge": {
+    "points": [
+      {
+        "id": "K01",
+        "name": "光圈",
+        "key": "光圈值越小，开口越大。",
+        "trap": "别把数值当直径。",
+        "original": "光圈值越小，开口越大。固定焦距、快门和感光度时，镜头开口越大，传感器在曝光期间接收的光越多，拍下的画面就越亮。",
+        "original_trap": "小数值不等于小开口。比较时要保持其余参数不变。",
+        "source": "摄影入门.md",
+        "line": 3,
+        "quiz": {
+          "question": "同一镜头，哪档开口最大？",
+          "options": [
+            "f/8",
+            "f/2",
+            "f/4",
+            "f/16"
+          ],
+          "answer": 1,
+          "explanation": "同一焦距下，光圈值越小，开口越大。"
+        },
+        "alternate": {
+          "question": "从 f/4 调到 f/8，开口怎样变？",
+          "options": [
+            "变小",
+            "变大",
+            "不变",
+            "与快门有关"
+          ],
+          "answer": 0,
+          "explanation": "数值增大，镜头的有效开口变小。"
+        },
+        "objective": "看懂光圈值",
+        "example": "夜景用大光圈",
+        "voice": "光圈值越小，镜头开口越大。夜景想多进光，可以开大光圈。",
+        "reveal": "选第二项。二是这里最小的光圈值。",
+        "diagram": "iris",
+        "short": "光圈值越小，开口越大。",
+        "hint": "别把数值当直径。"
+      },
+      {
+        "id": "K02",
+        "name": "快门",
+        "key": "曝光时间越短，拖影越少。",
+        "trap": "分母大，时间短。",
+        "original": "快门决定曝光时间。拍摄运动物体时，曝光时间越短，物体在曝光期间移动的距离通常就越小，画面里的拖影也随之减少。",
+        "original_trap": "分母大，时间短。读分数秒时不能只比较分母的大小就断定曝光更长。",
+        "source": "摄影入门.md",
+        "line": 16,
+        "quiz": {
+          "question": "拍飞鸟，哪档最能减少拖影？",
+          "options": [
+            "1/30 秒",
+            "1/60 秒",
+            "1/125 秒",
+            "1/1000 秒"
+          ],
+          "answer": 3,
+          "explanation": "千分之一秒最短，飞鸟移动的距离最小。"
+        },
+        "alternate": {
+          "question": "拍出流水拖影，优先选择哪一档？",
+          "options": [
+            "1/500 秒",
+            "1/1000 秒",
+            "1 秒",
+            "1/250 秒"
+          ],
+          "answer": 2,
+          "explanation": "一秒最长，能记录更长的运动轨迹。"
+        },
+        "objective": "比较快门速度",
+        "example": "定格飞鸟",
+        "voice": "快门控制曝光时间。想定格飞鸟，就要缩短曝光时间，减少拖影。",
+        "reveal": "选第四项。千分之一秒，时间最短。",
+        "diagram": "motion",
+        "short": "曝光时间越短，拖影越少。",
+        "hint": "分母大，时间短。"
+      },
+      {
+        "id": "K03",
+        "name": "感光度",
+        "key": "提高感光度通常能提亮。",
+        "trap": "进光量不变。",
+        "original": "固定光圈与快门，提高感光度通常会使输出画面变亮。感光度控制成像信号的处理，不会让镜头在同一段时间内多接收光。",
+        "original_trap": "不能把提亮等同于增加进光量。暗处的噪点也可能随之更明显。",
+        "source": "摄影入门.md",
+        "line": 29,
+        "quiz": {
+          "question": "只提高感光度，镜头进光量怎样变？",
+          "options": [
+            "不变",
+            "增多",
+            "减少",
+            "先增后减"
+          ],
+          "answer": 0,
+          "explanation": "光圈和快门不变，进光量就没有增加。"
+        },
+        "alternate": {
+          "question": "固定曝光参数，仅提高感光度有何作用？",
+          "options": [
+            "改变焦距",
+            "延长快门",
+            "增加进光",
+            "通常提亮"
+          ],
+          "answer": 3,
+          "explanation": "成像信号的处理改变，进光量没有增加。"
+        },
+        "objective": "分清亮度和光量",
+        "example": "室内提亮",
+        "voice": "只提高感光度，照片通常会变亮，但镜头接收的光量没有增加。",
+        "reveal": "选第一项。进光量仍由光圈和快门决定。",
+        "diagram": "signal",
+        "short": "提高感光度通常能提亮。",
+        "hint": "进光量不变。"
+      },
+      {
+        "id": "K04",
+        "name": "曝光补偿",
+        "key": "自动曝光时，加补偿能提亮。",
+        "trap": "留意参数上限。",
+        "original": "自动曝光模式下，增加一档曝光补偿会把目标曝光量提高到原来的两倍。相机须有可调空间，才能让实际效果接近目标值。",
+        "original_trap": "白雪容易拍成灰色。要让白雪更亮通常应增加补偿，不能把方向弄反。",
+        "source": "摄影入门.md",
+        "line": 42,
+        "quiz": {
+          "question": "自动曝光拍雪偏灰，先试哪一档？",
+          "options": [
+            "−2 EV",
+            "−1 EV",
+            "+1 EV",
+            "0 EV"
+          ],
+          "answer": 2,
+          "explanation": "加一档提高目标曝光，白雪更接近白色。"
+        },
+        "alternate": {
+          "question": "自动曝光下画面太亮，想压暗一档怎么调？",
+          "options": [
+            "+1 EV",
+            "−1 EV",
+            "+2 EV",
+            "0 EV"
+          ],
+          "answer": 1,
+          "explanation": "负补偿降低目标曝光。"
+        },
+        "objective": "判断补偿方向",
+        "example": "白雪偏灰",
+        "voice": "自动曝光拍雪，白雪可能看起来发灰。试着增加补偿，也要留意参数上限。",
+        "reveal": "选第三项。加一档，让雪景更亮。",
+        "diagram": "ev",
+        "short": "自动曝光时，加补偿能提亮。",
+        "hint": "留意参数上限。"
+      }
+    ],
+    "problems": []
+  },
+  "storyboard": [
+    {
+      "kind": "title",
+      "point": "",
+      "intent": "建立本节目标",
+      "seconds": 4,
+      "frames": 120,
+      "chars": 14,
+      "cps": 3.5,
+      "text": [
+        "摄影入门 · 曝光的四个判断"
+      ],
+      "start": 0
+    },
+    {
+      "kind": "concept",
+      "point": "K01",
+      "intent": "理解原理并辨别误区",
+      "seconds": 7,
+      "frames": 210,
+      "chars": 30,
+      "cps": 4.286,
+      "text": [
+        "看懂光圈值",
+        "光圈值越小，开口越大。",
+        "别把数值当直径。",
+        "夜景用大光圈"
+      ],
+      "start": 120
+    },
+    {
+      "kind": "quiz",
+      "point": "K01",
+      "intent": "先独立作答，再核对依据",
+      "seconds": 10,
+      "frames": 300,
+      "chars": 42,
+      "cps": 4.2,
+      "text": [
+        "同一镜头，哪档开口最大？",
+        "f/8",
+        "f/2",
+        "f/4",
+        "f/16",
+        "同一焦距下，光圈值越小，开口越大。"
+      ],
+      "start": 330
+    },
+    {
+      "kind": "concept",
+      "point": "K02",
+      "intent": "理解原理并辨别误区",
+      "seconds": 7,
+      "frames": 210,
+      "chars": 30,
+      "cps": 4.286,
+      "text": [
+        "比较快门速度",
+        "曝光时间越短，拖影越少。",
+        "分母大，时间短。",
+        "定格飞鸟"
+      ],
+      "start": 630
+    },
+    {
+      "kind": "quiz",
+      "point": "K02",
+      "intent": "先独立作答，再核对依据",
+      "seconds": 10,
+      "frames": 300,
+      "chars": 58,
+      "cps": 5.8,
+      "text": [
+        "拍飞鸟，哪档最能减少拖影？",
+        "1/30 秒",
+        "1/60 秒",
+        "1/125 秒",
+        "1/1000 秒",
+        "千分之一秒最短，飞鸟移动的距离最小。"
+      ],
+      "start": 840
+    },
+    {
+      "kind": "concept",
+      "point": "K03",
+      "intent": "理解原理并辨别误区",
+      "seconds": 7,
+      "frames": 210,
+      "chars": 28,
+      "cps": 4.0,
+      "text": [
+        "分清亮度和光量",
+        "提高感光度通常能提亮。",
+        "进光量不变。",
+        "室内提亮"
+      ],
+      "start": 1140
+    },
+    {
+      "kind": "quiz",
+      "point": "K03",
+      "intent": "先独立作答，再核对依据",
+      "seconds": 10,
+      "frames": 300,
+      "chars": 43,
+      "cps": 4.3,
+      "text": [
+        "只提高感光度，镜头进光量怎样变？",
+        "不变",
+        "增多",
+        "减少",
+        "先增后减",
+        "光圈和快门不变，进光量就没有增加。"
+      ],
+      "start": 1350
+    },
+    {
+      "kind": "concept",
+      "point": "K04",
+      "intent": "理解原理并辨别误区",
+      "seconds": 7,
+      "frames": 210,
+      "chars": 30,
+      "cps": 4.286,
+      "text": [
+        "判断补偿方向",
+        "自动曝光时，加补偿能提亮。",
+        "留意参数上限。",
+        "白雪偏灰"
+      ],
+      "start": 1650
+    },
+    {
+      "kind": "quiz",
+      "point": "K04",
+      "intent": "先独立作答，再核对依据",
+      "seconds": 10,
+      "frames": 300,
+      "chars": 52,
+      "cps": 5.2,
+      "text": [
+        "自动曝光拍雪偏灰，先试哪一档？",
+        "−2 EV",
+        "−1 EV",
+        "+1 EV",
+        "0 EV",
+        "加一档提高目标曝光，白雪更接近白色。"
+      ],
+      "start": 1860
+    },
+    {
+      "kind": "end",
+      "point": "",
+      "intent": "串联本节知识点",
+      "seconds": 5,
+      "frames": 150,
+      "chars": 11,
+      "cps": 2.2,
+      "text": [
+        "光圈",
+        "快门",
+        "感光度",
+        "曝光补偿"
+      ],
+      "start": 2160
+    }
+  ],
+  "video": {
+    "title": "摄影入门 · 曝光的四个判断",
+    "style": "standard",
+    "theme": "aurora",
+    "fps": 30,
+    "frames": 2310,
+    "est_seconds": 77,
+    "nodes": [
+      {
+        "id": "K01",
+        "name": "光圈",
+        "key": "光圈值越小，开口越大。",
+        "trap": "别把数值当直径。",
+        "original": "光圈值越小，开口越大。固定焦距、快门和感光度时，镜头开口越大，传感器在曝光期间接收的光越多，拍下的画面就越亮。",
+        "original_trap": "小数值不等于小开口。比较时要保持其余参数不变。",
+        "source": "摄影入门.md",
+        "line": 3,
+        "quiz": {
+          "question": "同一镜头，哪档开口最大？",
+          "options": [
+            "f/8",
+            "f/2",
+            "f/4",
+            "f/16"
+          ],
+          "answer": 1,
+          "explanation": "同一焦距下，光圈值越小，开口越大。"
+        },
+        "alternate": {
+          "question": "从 f/4 调到 f/8，开口怎样变？",
+          "options": [
+            "变小",
+            "变大",
+            "不变",
+            "与快门有关"
+          ],
+          "answer": 0,
+          "explanation": "数值增大，镜头的有效开口变小。"
+        },
+        "objective": "看懂光圈值",
+        "example": "夜景用大光圈",
+        "voice": "光圈值越小，镜头开口越大。夜景想多进光，可以开大光圈。",
+        "reveal": "选第二项。二是这里最小的光圈值。",
+        "diagram": "iris",
+        "short": "光圈值越小，开口越大。",
+        "hint": "别把数值当直径。"
+      },
+      {
+        "id": "K02",
+        "name": "快门",
+        "key": "曝光时间越短，拖影越少。",
+        "trap": "分母大，时间短。",
+        "original": "快门决定曝光时间。拍摄运动物体时，曝光时间越短，物体在曝光期间移动的距离通常就越小，画面里的拖影也随之减少。",
+        "original_trap": "分母大，时间短。读分数秒时不能只比较分母的大小就断定曝光更长。",
+        "source": "摄影入门.md",
+        "line": 16,
+        "quiz": {
+          "question": "拍飞鸟，哪档最能减少拖影？",
+          "options": [
+            "1/30 秒",
+            "1/60 秒",
+            "1/125 秒",
+            "1/1000 秒"
+          ],
+          "answer": 3,
+          "explanation": "千分之一秒最短，飞鸟移动的距离最小。"
+        },
+        "alternate": {
+          "question": "拍出流水拖影，优先选择哪一档？",
+          "options": [
+            "1/500 秒",
+            "1/1000 秒",
+            "1 秒",
+            "1/250 秒"
+          ],
+          "answer": 2,
+          "explanation": "一秒最长，能记录更长的运动轨迹。"
+        },
+        "objective": "比较快门速度",
+        "example": "定格飞鸟",
+        "voice": "快门控制曝光时间。想定格飞鸟，就要缩短曝光时间，减少拖影。",
+        "reveal": "选第四项。千分之一秒，时间最短。",
+        "diagram": "motion",
+        "short": "曝光时间越短，拖影越少。",
+        "hint": "分母大，时间短。"
+      },
+      {
+        "id": "K03",
+        "name": "感光度",
+        "key": "提高感光度通常能提亮。",
+        "trap": "进光量不变。",
+        "original": "固定光圈与快门，提高感光度通常会使输出画面变亮。感光度控制成像信号的处理，不会让镜头在同一段时间内多接收光。",
+        "original_trap": "不能把提亮等同于增加进光量。暗处的噪点也可能随之更明显。",
+        "source": "摄影入门.md",
+        "line": 29,
+        "quiz": {
+          "question": "只提高感光度，镜头进光量怎样变？",
+          "options": [
+            "不变",
+            "增多",
+            "减少",
+            "先增后减"
+          ],
+          "answer": 0,
+          "explanation": "光圈和快门不变，进光量就没有增加。"
+        },
+        "alternate": {
+          "question": "固定曝光参数，仅提高感光度有何作用？",
+          "options": [
+            "改变焦距",
+            "延长快门",
+            "增加进光",
+            "通常提亮"
+          ],
+          "answer": 3,
+          "explanation": "成像信号的处理改变，进光量没有增加。"
+        },
+        "objective": "分清亮度和光量",
+        "example": "室内提亮",
+        "voice": "只提高感光度，照片通常会变亮，但镜头接收的光量没有增加。",
+        "reveal": "选第一项。进光量仍由光圈和快门决定。",
+        "diagram": "signal",
+        "short": "提高感光度通常能提亮。",
+        "hint": "进光量不变。"
+      },
+      {
+        "id": "K04",
+        "name": "曝光补偿",
+        "key": "自动曝光时，加补偿能提亮。",
+        "trap": "留意参数上限。",
+        "original": "自动曝光模式下，增加一档曝光补偿会把目标曝光量提高到原来的两倍。相机须有可调空间，才能让实际效果接近目标值。",
+        "original_trap": "白雪容易拍成灰色。要让白雪更亮通常应增加补偿，不能把方向弄反。",
+        "source": "摄影入门.md",
+        "line": 42,
+        "quiz": {
+          "question": "自动曝光拍雪偏灰，先试哪一档？",
+          "options": [
+            "−2 EV",
+            "−1 EV",
+            "+1 EV",
+            "0 EV"
+          ],
+          "answer": 2,
+          "explanation": "加一档提高目标曝光，白雪更接近白色。"
+        },
+        "alternate": {
+          "question": "自动曝光下画面太亮，想压暗一档怎么调？",
+          "options": [
+            "+1 EV",
+            "−1 EV",
+            "+2 EV",
+            "0 EV"
+          ],
+          "answer": 1,
+          "explanation": "负补偿降低目标曝光。"
+        },
+        "objective": "判断补偿方向",
+        "example": "白雪偏灰",
+        "voice": "自动曝光拍雪，白雪可能看起来发灰。试着增加补偿，也要留意参数上限。",
+        "reveal": "选第三项。加一档，让雪景更亮。",
+        "diagram": "ev",
+        "short": "自动曝光时，加补偿能提亮。",
+        "hint": "留意参数上限。"
+      }
+    ],
+    "scenes": [
+      {
+        "kind": "title",
+        "point": "",
+        "intent": "建立本节目标",
+        "seconds": 4,
+        "frames": 120,
+        "chars": 14,
+        "cps": 3.5,
+        "text": [
+          "摄影入门 · 曝光的四个判断"
+        ],
+        "start": 0
+      },
+      {
+        "kind": "concept",
+        "point": "K01",
+        "intent": "理解原理并辨别误区",
+        "seconds": 7,
+        "frames": 210,
+        "chars": 30,
+        "cps": 4.286,
+        "text": [
+          "看懂光圈值",
+          "光圈值越小，开口越大。",
+          "别把数值当直径。",
+          "夜景用大光圈"
+        ],
+        "start": 120
+      },
+      {
+        "kind": "quiz",
+        "point": "K01",
+        "intent": "先独立作答，再核对依据",
+        "seconds": 10,
+        "frames": 300,
+        "chars": 42,
+        "cps": 4.2,
+        "text": [
+          "同一镜头，哪档开口最大？",
+          "f/8",
+          "f/2",
+          "f/4",
+          "f/16",
+          "同一焦距下，光圈值越小，开口越大。"
+        ],
+        "start": 330
+      },
+      {
+        "kind": "concept",
+        "point": "K02",
+        "intent": "理解原理并辨别误区",
+        "seconds": 7,
+        "frames": 210,
+        "chars": 30,
+        "cps": 4.286,
+        "text": [
+          "比较快门速度",
+          "曝光时间越短，拖影越少。",
+          "分母大，时间短。",
+          "定格飞鸟"
+        ],
+        "start": 630
+      },
+      {
+        "kind": "quiz",
+        "point": "K02",
+        "intent": "先独立作答，再核对依据",
+        "seconds": 10,
+        "frames": 300,
+        "chars": 58,
+        "cps": 5.8,
+        "text": [
+          "拍飞鸟，哪档最能减少拖影？",
+          "1/30 秒",
+          "1/60 秒",
+          "1/125 秒",
+          "1/1000 秒",
+          "千分之一秒最短，飞鸟移动的距离最小。"
+        ],
+        "start": 840
+      },
+      {
+        "kind": "concept",
+        "point": "K03",
+        "intent": "理解原理并辨别误区",
+        "seconds": 7,
+        "frames": 210,
+        "chars": 28,
+        "cps": 4.0,
+        "text": [
+          "分清亮度和光量",
+          "提高感光度通常能提亮。",
+          "进光量不变。",
+          "室内提亮"
+        ],
+        "start": 1140
+      },
+      {
+        "kind": "quiz",
+        "point": "K03",
+        "intent": "先独立作答，再核对依据",
+        "seconds": 10,
+        "frames": 300,
+        "chars": 43,
+        "cps": 4.3,
+        "text": [
+          "只提高感光度，镜头进光量怎样变？",
+          "不变",
+          "增多",
+          "减少",
+          "先增后减",
+          "光圈和快门不变，进光量就没有增加。"
+        ],
+        "start": 1350
+      },
+      {
+        "kind": "concept",
+        "point": "K04",
+        "intent": "理解原理并辨别误区",
+        "seconds": 7,
+        "frames": 210,
+        "chars": 30,
+        "cps": 4.286,
+        "text": [
+          "判断补偿方向",
+          "自动曝光时，加补偿能提亮。",
+          "留意参数上限。",
+          "白雪偏灰"
+        ],
+        "start": 1650
+      },
+      {
+        "kind": "quiz",
+        "point": "K04",
+        "intent": "先独立作答，再核对依据",
+        "seconds": 10,
+        "frames": 300,
+        "chars": 52,
+        "cps": 5.2,
+        "text": [
+          "自动曝光拍雪偏灰，先试哪一档？",
+          "−2 EV",
+          "−1 EV",
+          "+1 EV",
+          "0 EV",
+          "加一档提高目标曝光，白雪更接近白色。"
+        ],
+        "start": 1860
+      },
+      {
+        "kind": "end",
+        "point": "",
+        "intent": "串联本节知识点",
+        "seconds": 5,
+        "frames": 150,
+        "chars": 11,
+        "cps": 2.2,
+        "text": [
+          "光圈",
+          "快门",
+          "感光度",
+          "曝光补偿"
+        ],
+        "start": 2160
+      }
+    ],
+    "animated": true
+  },
+  "game": {
+    "type": "quiz_rush",
+    "skin": "aurora",
+    "mechanics": "连击与错题再练",
+    "levels": [
+      {
+        "id": "K01",
+        "name": "光圈",
+        "question": "同一镜头，哪档开口最大？",
+        "options": [
+          "f/8",
+          "f/2",
+          "f/4",
+          "f/16"
+        ],
+        "answer": 1,
+        "explanation": "同一焦距下，光圈值越小，开口越大。",
+        "retry": {
+          "question": "从 f/4 调到 f/8，开口怎样变？",
+          "options": [
+            "变小",
+            "变大",
+            "不变",
+            "与快门有关"
+          ],
+          "answer": 0,
+          "explanation": "数值增大，镜头的有效开口变小。"
+        }
+      },
+      {
+        "id": "K02",
+        "name": "快门",
+        "question": "拍飞鸟，哪档最能减少拖影？",
+        "options": [
+          "1/30 秒",
+          "1/60 秒",
+          "1/125 秒",
+          "1/1000 秒"
+        ],
+        "answer": 3,
+        "explanation": "千分之一秒最短，飞鸟移动的距离最小。",
+        "retry": {
+          "question": "拍出流水拖影，优先选择哪一档？",
+          "options": [
+            "1/500 秒",
+            "1/1000 秒",
+            "1 秒",
+            "1/250 秒"
+          ],
+          "answer": 2,
+          "explanation": "一秒最长，能记录更长的运动轨迹。"
+        }
+      },
+      {
+        "id": "K03",
+        "name": "感光度",
+        "question": "只提高感光度，镜头进光量怎样变？",
+        "options": [
+          "不变",
+          "增多",
+          "减少",
+          "先增后减"
+        ],
+        "answer": 0,
+        "explanation": "光圈和快门不变，进光量就没有增加。",
+        "retry": {
+          "question": "固定曝光参数，仅提高感光度有何作用？",
+          "options": [
+            "改变焦距",
+            "延长快门",
+            "增加进光",
+            "通常提亮"
+          ],
+          "answer": 3,
+          "explanation": "成像信号的处理改变，进光量没有增加。"
+        }
+      },
+      {
+        "id": "K04",
+        "name": "曝光补偿",
+        "question": "自动曝光拍雪偏灰，先试哪一档？",
+        "options": [
+          "−2 EV",
+          "−1 EV",
+          "+1 EV",
+          "0 EV"
+        ],
+        "answer": 2,
+        "explanation": "加一档提高目标曝光，白雪更接近白色。",
+        "retry": {
+          "question": "自动曝光下画面太亮，想压暗一档怎么调？",
+          "options": [
+            "+1 EV",
+            "−1 EV",
+            "+2 EV",
+            "0 EV"
+          ],
+          "answer": 1,
+          "explanation": "负补偿降低目标曝光。"
+        }
+      }
+    ],
+    "count": 4,
+    "generated_by": "template",
+    "fallback": false,
+    "reason": "",
+    "enhanced": true,
+    "game_id": "2b2a9cc525",
+    "bytes": 9755,
+    "inline_scripts": 1,
+    "external_refs": 0,
+    "answer_in_html": true,
+    "build_ms": 1.6022
+  },
+  "qa": {
+    "checks": [
+      {
+        "id": "coverage",
+        "status": "pass",
+        "actual": 4,
+        "hint": ""
+      },
+      {
+        "id": "fidelity",
+        "status": "pass",
+        "actual": [],
+        "hint": ""
+      },
+      {
+        "id": "reading_speed",
+        "status": "pass",
+        "actual": 4.286,
+        "hint": ""
+      },
+      {
+        "id": "quiz_validity",
+        "status": "pass",
+        "actual": 1.0,
+        "hint": ""
+      },
+      {
+        "id": "duration_budget",
+        "status": "pass",
+        "actual": 77,
+        "hint": ""
+      },
+      {
+        "id": "game_usable",
+        "status": "pass",
+        "actual": 4,
+        "hint": ""
+      },
+      {
+        "id": "extract_problems",
+        "status": "pass",
+        "actual": [],
+        "hint": ""
+      },
+      {
+        "id": "option_unique",
+        "status": "pass",
+        "actual": [],
+        "hint": ""
+      },
+      {
+        "id": "term_guard",
+        "status": "pass",
+        "actual": [],
+        "hint": ""
+      },
+      {
+        "id": "same_scope",
+        "status": "pass",
+        "actual": [
+          "K01",
+          "K02",
+          "K03",
+          "K04"
+        ],
+        "hint": ""
+      }
+    ],
+    "warned": 0,
+    "failed": 0,
+    "score": 100
+  },
+  "history": [
+    {
+      "round": 0,
+      "score": 95,
+      "checks": [
+        {
+          "id": "coverage",
+          "status": "pass",
+          "actual": 4,
+          "hint": ""
+        },
+        {
+          "id": "fidelity",
+          "status": "pass",
+          "actual": [],
+          "hint": ""
+        },
+        {
+          "id": "reading_speed",
+          "status": "warn",
+          "actual": 13.571,
+          "hint": "改用短讲解并保留误区"
+        },
+        {
+          "id": "quiz_validity",
+          "status": "pass",
+          "actual": 1.0,
+          "hint": ""
+        },
+        {
+          "id": "duration_budget",
+          "status": "pass",
+          "actual": 77,
+          "hint": ""
+        },
+        {
+          "id": "game_usable",
+          "status": "pass",
+          "actual": 4,
+          "hint": ""
+        },
+        {
+          "id": "extract_problems",
+          "status": "pass",
+          "actual": [],
+          "hint": ""
+        },
+        {
+          "id": "option_unique",
+          "status": "pass",
+          "actual": [],
+          "hint": ""
+        },
+        {
+          "id": "term_guard",
+          "status": "pass",
+          "actual": [],
+          "hint": ""
+        },
+        {
+          "id": "same_scope",
+          "status": "pass",
+          "actual": [
+            "K01",
+            "K02",
+            "K03",
+            "K04"
+          ],
+          "hint": ""
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "score": 100,
+      "checks": [
+        {
+          "id": "coverage",
+          "status": "pass",
+          "actual": 4,
+          "hint": ""
+        },
+        {
+          "id": "fidelity",
+          "status": "pass",
+          "actual": [],
+          "hint": ""
+        },
+        {
+          "id": "reading_speed",
+          "status": "pass",
+          "actual": 4.286,
+          "hint": ""
+        },
+        {
+          "id": "quiz_validity",
+          "status": "pass",
+          "actual": 1.0,
+          "hint": ""
+        },
+        {
+          "id": "duration_budget",
+          "status": "pass",
+          "actual": 77,
+          "hint": ""
+        },
+        {
+          "id": "game_usable",
+          "status": "pass",
+          "actual": 4,
+          "hint": ""
+        },
+        {
+          "id": "extract_problems",
+          "status": "pass",
+          "actual": [],
+          "hint": ""
+        },
+        {
+          "id": "option_unique",
+          "status": "pass",
+          "actual": [],
+          "hint": ""
+        },
+        {
+          "id": "term_guard",
+          "status": "pass",
+          "actual": [],
+          "hint": ""
+        },
+        {
+          "id": "same_scope",
+          "status": "pass",
+          "actual": [
+            "K01",
+            "K02",
+            "K03",
+            "K04"
+          ],
+          "hint": ""
+        }
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "name": "parse",
+      "ms": 0.9568
+    },
+    {
+      "name": "extract",
+      "ms": 0.5836
+    },
+    {
+      "name": "storyboard",
+      "ms": 0.0546
+    },
+    {
+      "name": "video_script",
+      "ms": 0.0059
+    },
+    {
+      "name": "game_script",
+      "ms": 0.1412
+    },
+    {
+      "name": "quality_gate",
+      "ms": 0.1898
+    },
+    {
+      "name": "repair",
+      "ms": 0.0117
+    },
+    {
+      "name": "storyboard",
+      "ms": 0.0403
+    },
+    {
+      "name": "video_script",
+      "ms": 0.0047
+    },
+    {
+      "name": "game_script",
+      "ms": 0.0636
+    },
+    {
+      "name": "quality_gate",
+      "ms": 0.1002
+    },
+    {
+      "name": "interactive",
+      "ms": 1.9992
+    }
+  ],
+  "total_ms": 4.1516,
+  "options": {
+    "generator": "template",
+    "baseline": false,
+    "style": "standard",
+    "theme": "aurora",
+    "skin": "aurora",
+    "budget": 180,
+    "short": false,
+    "source": [
+      "摄影入门.md"
+    ],
+    "interactive": true
+  },
+  "interactive": {
+    "file": "courseware_interactive.html",
+    "bytes": 18790,
+    "points": 4
+  }
+}

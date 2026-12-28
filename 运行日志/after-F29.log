@@ -1,0 +1,66 @@
+{
+  start: '2026-12-28T12:27:58.198Z',
+  end: '2026-12-28T12:28:32.962Z',
+  browser: '159.0.4402.78',
+  version: 'after',
+  n: 144,
+  per: [
+    { seed: 17, actions: 1.75, retention: 0.8333333333333334 },
+    { seed: 43, actions: 1.75, retention: 0.8333333333333334 },
+    { seed: 89, actions: 1.75, retention: 0.8333333333333334 }
+  ],
+  actions: 1.75,
+  restored: 120,
+  passed: 144,
+  offline: 144,
+  overflow: 0,
+  bytes: 17953.5,
+  median: 55.6,
+  p95: 72,
+  errors: [],
+  net: []
+}
+{
+  start: '2026-12-28T12:28:32.965Z',
+  end: '2026-12-28T12:29:08.891Z',
+  browser: '159.0.4402.78',
+  version: 'no_jump',
+  n: 144,
+  per: [
+    { seed: 17, actions: 4, retention: 0.8333333333333334 },
+    { seed: 43, actions: 4, retention: 0.8333333333333334 },
+    { seed: 89, actions: 4, retention: 0.8333333333333334 }
+  ],
+  actions: 4,
+  restored: 120,
+  passed: 144,
+  offline: 144,
+  overflow: 0,
+  bytes: 17954.5,
+  median: 55.3,
+  p95: 70.7,
+  errors: [],
+  net: []
+}
+{
+  start: '2026-12-28T12:29:08.894Z',
+  end: '2026-12-28T12:29:44.731Z',
+  browser: '159.0.4402.78',
+  version: 'no_save',
+  n: 144,
+  per: [
+    { seed: 17, actions: 1.75, retention: 0 },
+    { seed: 43, actions: 1.75, retention: 0 },
+    { seed: 89, actions: 1.75, retention: 0 }
+  ],
+  actions: 1.75,
+  restored: 0,
+  passed: 144,
+  offline: 144,
+  overflow: 0,
+  bytes: 17954.5,
+  median: 52.6,
+  p95: 75.7,
+  errors: [],
+  net: []
+}

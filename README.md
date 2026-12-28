@@ -1,4 +1,30 @@
-# 启思　互动 H5 微课与课件工作流
+# 期末项目 F29　摄影入门互动微课
+
+**周影桥　｜　数媒2班　｜　2025311087　｜　M 档**
+
+[完整提交包](https://github.com/m-ying47/qisi-f29/releases/download/v1.0/f29-submission.zip)　·　[源码与实验数据](https://github.com/m-ying47/qisi-f29/releases/download/v1.0/f29-data.zip)　·　[报告 PDF](reports/f29.pdf)　·　[Word 报告](https://github.com/m-ying47/qisi-f29/releases/download/v1.0/f29-report.docx)
+
+[下载互动微课](https://github.com/m-ying47/qisi-f29/releases/download/v1.0/courseware_interactive.html)　·　[查看设计与实现](docs/final/F29_设计与实现.md)　·　[实测结果](prototype/backend/final_results/F29/comparison.json)　·　[实验四](https://github.com/m-ying47/qisi-lab4)
+
+下载单文件 HTML 后双击打开。试试从目录直达“曝光补偿”，展开例子、调整滑块、完成一题，再刷新查看记录。
+
+![微课目录、光圈示意与即时测验](prototype/backend/final_results/F29/interaction/start.png)
+
+| 固定任务回放 | 实验四顺序练习 | F29 微课 |
+|---|---:|---:|
+| 提交指定题目的平均点按 | 4.00 次 | 1.75 次 |
+| 刷新后恢复题目与解析 | 0 / 144 | 120 / 144 |
+| 判题和解析核对 | 144 / 144 | 144 / 144 |
+
+上述数据来自自动化回放。禁用存储的 24 个测试无法在刷新后续学。详见[消融与原始数据](prototype/backend/final_results/F29/)。
+
+## 版本与下载
+
+- 默认分支为 \`final/2025311087-F29\`。[基线 main](https://github.com/m-ying47/qisi-f29/tree/main) 和 [改动对比](https://github.com/m-ying47/qisi-f29/compare/main...final/2025311087-F29) 可直接查看。
+- [完整提交历史](https://github.com/m-ying47/qisi-f29/commits/final/2025311087-F29)　·　[选题卡](docs/final/F29_选题卡.md)　·　[演示提纲](docs/final/F29_现场演示.md)
+- [实验四和期末项目合并下载](https://github.com/m-ying47/qisi-lab4/releases/download/v1.0/coursework-all.zip)
+
+报告与压缩包保留首次交付的原始版本，文中关于本地仓库的说明对应当时的状态。本次已上传 GitHub，远程地址以本页为准。
 
 本工程在实验三的本地 PWA 基础上扩展。使用机器为 Windows 11、Edge 159、Python 3.12.14、Node.js 25.8.0、npm 11.11.0。报告中“原版”限于本地可复现版本。课程完整仓库和配套 Markdown 未随指南提供。
 
@@ -52,6 +78,6 @@
 ## 历史与说明
 
 - 文档在 docs/final，含选题卡、设计与实现、演示建议和 PR 文稿。期末 PDF 在 docs/labs/final。
-- 附带的 qisi.bundle 可以在本地还原提交历史。到包含该文件的目录执行 git clone -b final/2025311087-F29 qisi.bundle qisi-history，再执行 git -C qisi-history log --oneline。main 与标签 lab4-baseline 指向 F29 改造之前的快照。
-- 班级项目使用本地适配版，原有 Flutter 与课程全量后端未包含。时间线为真实的同日生成记录，未将自动化记录作为学生亲自完成的跨日工作。未上传公共仓库，PR 文稿尚未发送。
+- 数据压缩包中的 qisi.bundle 可以在本地还原提交历史。到包含该文件的目录执行 git clone -b final/2025311087-F29 qisi.bundle qisi-history，再执行 git -C qisi-history log --oneline。main 与标签 lab4-baseline 指向 F29 改造之前的快照。
+- 班级项目使用本地适配版，原有 Flutter 与课程全量后端未包含。时间线为真实的同日生成记录，未将自动化记录作为学生亲自完成的跨日工作。PR 文稿保留在文档目录，未发起合并。
 - AI 辅助范围包括代码、脚本、自动回放和报告草稿。原题及选项来源于本包内的两份课件。模型改写读入静态题面，无可用文件时走模板。游戏和独立课件答案可查看，仅用于自测。
