@@ -1,0 +1,138 @@
+{
+  "baseline": {
+    "start": "2026-12-28T12:36:36.256Z",
+    "end": "2026-12-28T12:37:11.314Z",
+    "browser": "159.0.4402.78",
+    "version": "baseline",
+    "n": 144,
+    "per": [
+      {
+        "seed": 17,
+        "actions": 4,
+        "retention": 0
+      },
+      {
+        "seed": 43,
+        "actions": 4,
+        "retention": 0
+      },
+      {
+        "seed": 89,
+        "actions": 4,
+        "retention": 0
+      }
+    ],
+    "actions": 4,
+    "restored": 0,
+    "passed": 144,
+    "offline": 144,
+    "overflow": 0,
+    "bytes": 9392,
+    "median": 48.1,
+    "p95": 71.2,
+    "errors": [],
+    "net": []
+  },
+  "after": {
+    "start": "2026-12-28T12:37:11.328Z",
+    "end": "2026-12-28T12:37:46.951Z",
+    "browser": "159.0.4402.78",
+    "version": "after",
+    "n": 144,
+    "per": [
+      {
+        "seed": 17,
+        "actions": 1.75,
+        "retention": 0.8333333333333334
+      },
+      {
+        "seed": 43,
+        "actions": 1.75,
+        "retention": 0.8333333333333334
+      },
+      {
+        "seed": 89,
+        "actions": 1.75,
+        "retention": 0.8333333333333334
+      }
+    ],
+    "actions": 1.75,
+    "restored": 120,
+    "passed": 144,
+    "offline": 144,
+    "overflow": 0,
+    "bytes": 17953.5,
+    "median": 57.2,
+    "p95": 75.6,
+    "errors": [],
+    "net": []
+  },
+  "no_jump": {
+    "start": "2026-12-28T12:37:46.954Z",
+    "end": "2026-12-28T12:38:26.279Z",
+    "browser": "159.0.4402.78",
+    "version": "no_jump",
+    "n": 144,
+    "per": [
+      {
+        "seed": 17,
+        "actions": 4,
+        "retention": 0.8333333333333334
+      },
+      {
+        "seed": 43,
+        "actions": 4,
+        "retention": 0.8333333333333334
+      },
+      {
+        "seed": 89,
+        "actions": 4,
+        "retention": 0.8333333333333334
+      }
+    ],
+    "actions": 4,
+    "restored": 120,
+    "passed": 144,
+    "offline": 144,
+    "overflow": 0,
+    "bytes": 17954.5,
+    "median": 60,
+    "p95": 87.7,
+    "errors": [],
+    "net": []
+  },
+  "no_save": {
+    "start": "2026-12-28T12:38:26.281Z",
+    "end": "2026-12-28T12:39:02.748Z",
+    "browser": "159.0.4402.78",
+    "version": "no_save",
+    "n": 144,
+    "per": [
+      {
+        "seed": 17,
+        "actions": 1.75,
+        "retention": 0
+      },
+      {
+        "seed": 43,
+        "actions": 1.75,
+        "retention": 0
+      },
+      {
+        "seed": 89,
+        "actions": 1.75,
+        "retention": 0
+      }
+    ],
+    "actions": 1.75,
+    "restored": 0,
+    "passed": 144,
+    "offline": 144,
+    "overflow": 0,
+    "bytes": 17954.5,
+    "median": 52.4,
+    "p95": 83.9,
+    "errors": [],
+    "net": []
+  }
+}
