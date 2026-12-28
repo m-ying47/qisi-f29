@@ -187,7 +187,7 @@ def export(plan,out,game=True,video=False,silent=False,preview=False):
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument('files',type=Path,nargs='*',default=[SOURCE/'摄影入门.md'])
-    for arg in ['baseline','build-game','render-video','silent','short','preview']:
+    for arg in ['baseline','build-game','render-video','silent','short','preview','interactive']:
         ap.add_argument('--'+arg,action='store_true')
     ap.add_argument('--game-type',choices=TYPES,default=TYPES[0])
     ap.add_argument('--style',default='standard',choices=['standard','quiz','speed'])
@@ -201,6 +201,9 @@ def main():
     p=run_workflow(a.files,a.game_type,a.baseline,a.style,a.theme,a.skin,a.duration_budget,a.generator,
                    a.limit,load(a.profile) if a.profile else None,a.short,a.llm_file)
     ok=export(p,a.out,a.build_game,a.render_video,a.silent,a.preview)
+    if ok and a.interactive:
+        from interactive import add_interactive
+        add_interactive(p,a.out);dump(a.out/'workflow.json',p)
     print(a.out.name, p['video']['frames'],'frames',p['total_ms'],'ms', [x['score'] for x in p['history']])
     if not ok:sys.exit(2)
 if __name__=='__main__':main()
