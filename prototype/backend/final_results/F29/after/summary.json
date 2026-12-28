@@ -1,0 +1,34 @@
+{
+  "start": "2026-12-28T12:27:58.198Z",
+  "end": "2026-12-28T12:28:32.962Z",
+  "browser": "159.0.4402.78",
+  "version": "after",
+  "n": 144,
+  "per": [
+    {
+      "seed": 17,
+      "actions": 1.75,
+      "retention": 0.8333333333333334
+    },
+    {
+      "seed": 43,
+      "actions": 1.75,
+      "retention": 0.8333333333333334
+    },
+    {
+      "seed": 89,
+      "actions": 1.75,
+      "retention": 0.8333333333333334
+    }
+  ],
+  "actions": 1.75,
+  "restored": 120,
+  "passed": 144,
+  "offline": 144,
+  "overflow": 0,
+  "bytes": 17953.5,
+  "median": 55.6,
+  "p95": 72,
+  "errors": [],
+  "net": []
+}

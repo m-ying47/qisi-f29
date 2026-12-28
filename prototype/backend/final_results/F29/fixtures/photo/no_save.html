@@ -1,0 +1,117 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#083e3b"><title>启思微课</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5ee;color:#103d39;font-family:"Microsoft YaHei","PingFang SC",sans-serif;line-height:1.6;--dark:#083e3b;--mute:#536d67;--sun:#ffd073;--line:#d6dfd9;--pale:#e3f2e7}
+main{width:min(1110px,93%);margin:0 auto}header,.flex,nav,.item,.progress{display:flex;align-items:center;gap:12px}header{height:78px;border-bottom:1px solid var(--line);margin-bottom:30px}header>strong{font-size:19px;letter-spacing:.06em}
+.logo{background:var(--dark);width:36px;height:36px;display:grid;place-items:center;border-radius:11px;color:var(--sun);font-size:26px}
+button{font:inherit;color:inherit;cursor:pointer;background:transparent;border:none;border-radius:10px;min-height:42px;line-height:1.45}button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #e79026;outline-offset:3px}
+button:disabled{cursor:default}button:hover:enabled{background:#e7eee8}h1,h2,h3,p{margin:0}h1{font-size:clamp(24px,3.3vw,36px);line-height:1.4}h2{font-size:34px}h3{font-size:20px}small,.muted{font-size:14px;color:var(--mute)}
+.right{margin-left:auto}.thin{border:1px solid var(--line);padding:7px 14px;font-size:14px}.brow{font-size:13px;letter-spacing:.15em;font-weight:bold;color:#487067}
+.top{display:flex;gap:18px;align-items:center;justify-content:space-between;margin:18px 0 26px}.progress{font-size:14px;font-weight:700;flex-shrink:0}.track{height:8px;background:#d8e3da;width:118px;border-radius:99px;overflow:hidden}.track i{display:block;background:#22815c;height:100%}
+.cols{display:grid;grid-template-columns:275px 1fr;gap:25px;align-items:start}aside,section{background:white;border-radius:19px;border:1px solid var(--line)}aside{padding:19px 16px}aside h3{font-size:17px;margin:0 4px}
+.item{padding:6px 4px;gap:1px;border-radius:11px;margin:5px 0;cursor:grab;position:relative}.item.active{background:var(--pale)}
+.item.drop{outline:2px dashed #258173}.item .handle{color:#567f75;padding:2px 4px;font-weight:bold;font-size:20px}.jump,.label{text-align:left;flex:1;min-width:0;font-size:16px;font-weight:bold;padding:8px 5px;overflow-wrap:anywhere}
+.arr{font-size:17px;width:28px;color:#40675f}.arr:disabled{opacity:.27}aside p{font-size:13px;color:var(--mute);margin:10px 4px}.divider{margin:14px 3px;border-top:1px solid var(--line)}
+#returnWrong{width:100%;border:1px solid var(--line);font-weight:600}#returnWrong:disabled{opacity:.55}
+.lesson{display:grid;gap:16px;min-width:0}#concept{background:var(--dark);display:grid;grid-template-columns:minmax(0,1fr) 225px;color:#fffef5;border:none;align-items:center;padding:24px 30px;gap:18px}
+#tag{font-weight:bold;color:var(--sun);letter-spacing:.09em;font-size:14px}#concept h2{margin:6px 0 9px;line-height:1.35}#summary{font-size:19px;line-height:1.6}
+#demo{font-size:14px;color:#f3f3dc;text-align:center;border-radius:14px;background:#15534e;padding:13px 16px}#demo label{display:block;font-size:13px}#demo svg{display:block;height:116px;width:100%;margin:0 auto}input[type=range]{accent-color:var(--sun);display:block;width:100%;margin:6px auto;cursor:pointer}
+#demo .big{font-size:25px;line-height:1.6;color:var(--sun);font-weight:bold}
+details{margin-top:15px;font-size:15px;color:#d2e9dd}summary{cursor:pointer;font-weight:600;color:#b4efd0}details p{margin-top:7px}
+section.test{padding:24px 30px}#test h3{font-size:21px;margin:6px 0 18px;line-height:1.55}.options{display:grid;grid-template-columns:1fr 1fr;gap:12px}.answer{text-align:left;border:1px solid #cddbd3;padding:13px 16px;font-size:17px;min-height:54px;overflow-wrap:anywhere}
+.answer b{color:#42746b;margin-right:16px}.answer.ok{background:#def5e5;color:#205c38;border-color:#328b5e}.answer.bad{color:#9d4326;background:#fff1e8;border-color:#c96142}
+#feedback{font-size:16px;margin-top:17px}#feedback strong{margin-right:9px}nav{margin-top:18px;justify-content:flex-end;flex-wrap:wrap}.next{color:#fff;background:var(--dark);padding:11px 24px}button.next:hover{background:#18675e}
+footer{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 0 45px;font-size:13px;color:var(--mute)}
+#result{padding:26px;background:var(--pale)}[hidden]{display:none!important}.lost{color:#9e4224}
+@media(max-width:820px){header{height:62px;margin-bottom:14px}header strong{font-size:16px}.cols{grid-template-columns:1fr;gap:14px}aside{padding:11px 13px}#list{display:grid;grid-template-columns:1fr 1fr;gap:5px}.item{margin:0;padding:3px}.item .handle,aside .divider,header small{display:none}.jump,.label{font-size:14px;padding:5px 4px}.arr{width:26px;padding:0}aside p{margin:6px 3px}.top{flex-wrap:wrap;margin:12px 0 15px;gap:8px}#returnWrong{width:auto;min-height:33px;font-size:13px;padding:4px 10px}#concept{padding:19px 18px;gap:11px;grid-template-columns:1fr 140px}section.test{padding:18px}#concept h2{font-size:26px}#summary{font-size:16px}#test h3{font-size:18px;margin-bottom:11px}.answer{padding:10px;font-size:15px}.answer b{margin-right:10px}#demo{padding:9px}#demo svg{height:92px}.options{gap:8px}.lesson{gap:12px}footer{flex-wrap:wrap}.item.drag{cursor:default}nav{gap:9px}#returnWrong:disabled{display:none}}
+@media(max-width:390px){#list{grid-template-columns:1fr 1fr}.arr{width:20px}.jump,.label{font-size:13px}#concept{grid-template-columns:1fr 108px;gap:9px;padding:15px}#tag{font-size:12px}#demo{padding:5px}#demo label{font-size:12px}.answer{font-size:14px;min-height:46px}header .thin{padding:5px 8px}#test h3{font-size:17px}section.test{padding:15px}.item .handle{display:none}.top h1{font-size:22px}}
+</style></head>
+<body><main>
+<header><div class="logo">✳</div><strong>启思微课</strong><small>自主学习</small><button class="thin right" id="download">导出记录</button></header>
+<div class="top"><h1 id="title"></h1><div class="progress"><div class="track"><i></i></div><span id="count"></span></div></div>
+<div class="cols"><aside><div class="flex"><h3>学习目录</h3><button id="restore" class="right" style="font-size:13px">还原顺序</button></div><div id="list"></div><p>拖动章节或点箭头调整顺序</p><div class="divider"></div><button id="returnWrong">回看错题</button></aside>
+<div class="lesson"><section id="concept"><div><div id="tag"></div><h2 id="name"></h2><p id="summary"></p>
+<details id="more"><summary>展开例子与易错点</summary><p id="extra"></p><p id="trap"></p></details></div><div id="demo"></div></section>
+<section class="test" id="test"><div class="brow">随堂小测　/　单选</div><h3></h3><div class="options"></div><div id="feedback" role="status"></div>
+<nav><button id="again" class="thin" hidden>再试一次</button><button class="next" hidden>下一节　→</button></nav></section>
+<section id="result" hidden><h3>完成本次学习</h3><p id="summaryText"></p></section></div></div>
+<footer><span id="status">进度保存在本机</span><button class="thin" id="reset">清空进度</button></footer></main>
+<script>
+'use strict';
+const C={"title":"摄影入门 · 曝光的四个判断","rows":[{"id":"K01","name":"光圈","key":"光圈值越小，开口越大。","trap":"别把数值当直径。","original":"光圈值越小，开口越大。固定焦距、快门和感光度时，镜头开口越大，传感器在曝光期间接收的光越多，拍下的画面就越亮。","original_trap":"小数值不等于小开口。比较时要保持其余参数不变。","source":"摄影入门.md","line":3,"quiz":{"question":"同一镜头，哪档开口最大？","options":["f/8","f/2","f/4","f/16"],"answer":1,"explanation":"同一焦距下，光圈值越小，开口越大。"},"alternate":{"question":"从 f/4 调到 f/8，开口怎样变？","options":["变小","变大","不变","与快门有关"],"answer":0,"explanation":"数值增大，镜头的有效开口变小。"},"objective":"看懂光圈值","example":"夜景用大光圈","voice":"光圈值越小，镜头开口越大。夜景想多进光，可以开大光圈。","reveal":"选第二项。二是这里最小的光圈值。","diagram":"iris","short":"光圈值越小，开口越大。","hint":"别把数值当直径。"},{"id":"K02","name":"快门","key":"曝光时间越短，拖影越少。","trap":"分母大，时间短。","original":"快门决定曝光时间。拍摄运动物体时，曝光时间越短，物体在曝光期间移动的距离通常就越小，画面里的拖影也随之减少。","original_trap":"分母大，时间短。读分数秒时不能只比较分母的大小就断定曝光更长。","source":"摄影入门.md","line":16,"quiz":{"question":"拍飞鸟，哪档最能减少拖影？","options":["1/30 秒","1/60 秒","1/125 秒","1/1000 秒"],"answer":3,"explanation":"千分之一秒最短，飞鸟移动的距离最小。"},"alternate":{"question":"拍出流水拖影，优先选择哪一档？","options":["1/500 秒","1/1000 秒","1 秒","1/250 秒"],"answer":2,"explanation":"一秒最长，能记录更长的运动轨迹。"},"objective":"比较快门速度","example":"定格飞鸟","voice":"快门控制曝光时间。想定格飞鸟，就要缩短曝光时间，减少拖影。","reveal":"选第四项。千分之一秒，时间最短。","diagram":"motion","short":"曝光时间越短，拖影越少。","hint":"分母大，时间短。"},{"id":"K03","name":"感光度","key":"提高感光度通常能提亮。","trap":"进光量不变。","original":"固定光圈与快门，提高感光度通常会使输出画面变亮。感光度控制成像信号的处理，不会让镜头在同一段时间内多接收光。","original_trap":"不能把提亮等同于增加进光量。暗处的噪点也可能随之更明显。","source":"摄影入门.md","line":29,"quiz":{"question":"只提高感光度，镜头进光量怎样变？","options":["不变","增多","减少","先增后减"],"answer":0,"explanation":"光圈和快门不变，进光量就没有增加。"},"alternate":{"question":"固定曝光参数，仅提高感光度有何作用？","options":["改变焦距","延长快门","增加进光","通常提亮"],"answer":3,"explanation":"成像信号的处理改变，进光量没有增加。"},"objective":"分清亮度和光量","example":"室内提亮","voice":"只提高感光度，照片通常会变亮，但镜头接收的光量没有增加。","reveal":"选第一项。进光量仍由光圈和快门决定。","diagram":"signal","short":"提高感光度通常能提亮。","hint":"进光量不变。"},{"id":"K04","name":"曝光补偿","key":"自动曝光时，加补偿能提亮。","trap":"留意参数上限。","original":"自动曝光模式下，增加一档曝光补偿会把目标曝光量提高到原来的两倍。相机须有可调空间，才能让实际效果接近目标值。","original_trap":"白雪容易拍成灰色。要让白雪更亮通常应增加补偿，不能把方向弄反。","source":"摄影入门.md","line":42,"quiz":{"question":"自动曝光拍雪偏灰，先试哪一档？","options":["−2 EV","−1 EV","+1 EV","0 EV"],"answer":2,"explanation":"加一档提高目标曝光，白雪更接近白色。"},"alternate":{"question":"自动曝光下画面太亮，想压暗一档怎么调？","options":["+1 EV","−1 EV","+2 EV","0 EV"],"answer":1,"explanation":"负补偿降低目标曝光。"},"objective":"判断补偿方向","example":"白雪偏灰","voice":"自动曝光拍雪，白雪可能看起来发灰。试着增加补偿，也要留意参数上限。","reveal":"选第三项。加一档，让雪景更亮。","diagram":"ev","short":"自动曝光时，加补偿能提亮。","hint":"留意参数上限。"}],"key":"qisi-course-v1-7205a78a5e6a259be7","jump":true,"persist":false}, $=s=>document.querySelector(s),rows=C.rows,ids=rows.map(p=>p.id),lookup=id=>rows.find(p=>p.id===id);
+window.courseKey=C.key;
+const init=()=>({now:ids[0],order:ids.slice(),picks:{},open:false,first:{}});
+let state=init(),storage=C.persist;
+function warn(){storage=false;$('#status').textContent='存储不可用，本次学习仍可继续，刷新后进度会丢失。';$('#status').classList.add('lost')}
+function valid(a){return a&&typeof a==='object'&&!Array.isArray(a)&&Object.entries(a).every(([id,x])=>ids.includes(id)&&Number.isInteger(x)&&x>=0&&x<4)}
+if(storage){try{
+ const raw=localStorage.getItem(C.key);
+ if(raw){try{const s=JSON.parse(raw);
+ if(ids.includes(s.now)&&Array.isArray(s.order)&&s.order.length===ids.length&&ids.every(id=>s.order.includes(id))&&valid(s.picks)&&valid(s.first))state=s;
+ else throw Error('bad')}catch{$('#status').textContent='旧记录损坏，已从头开始。'}}
+}catch{warn()}}else warn();
+function save(){if(storage)try{localStorage.setItem(C.key,JSON.stringify(state))}catch{warn()}}
+function text(s,v){$(s).textContent=v}
+function make(tag,parent,t,cl){let el=document.createElement(tag);el.textContent=t||'';if(cl)el.className=cl;parent.append(el);return el}
+function act(parent,t,cl,fn){let node=make('button',parent,t,cl);node.onclick=fn;return node}
+function wrongs(){return state.order.filter(id=>id in state.picks&&state.picks[id]!==lookup(id).quiz.answer)}
+function jump(id){state.now=id;state.open=false;save();show()}
+function move(from,to){if(!ids.includes(from)||!ids.includes(to))return;const a=state.order,idx=a.indexOf(to);a.splice(a.indexOf(from),1);a.splice(idx,0,from);save();menu()}
+function menu(){
+ let list=$('#list');list.replaceChildren();const answered=Object.keys(state.picks).length;
+ text('#count','已练 '+answered+' / '+ids.length);$('.track i').style.width=100*answered/ids.length+'%';
+ state.order.forEach((id,i)=>{
+ const row=lookup(id),item=make('div',list,'','item'+(state.now===id?' active':''));item.dataset.id=id;item.draggable=true;
+ make('span',item,'⠿','handle');
+ const mark=id in state.picks?(state.picks[id]===row.quiz.answer?'✓ ':'× '):'';
+ const label=mark+row.name;
+ if(C.jump){const a=act(item,label,'jump',()=>jump(id));a.setAttribute('aria-current',id===state.now?'step':'false')}else make('span',item,label,'label');
+ for(let d of [-1,1]){let b=act(item,d<0?'↑':'↓','arr',()=>move(id,state.order[i+d]));b.disabled=!state.order[i+d];b.ariaLabel=row.name+(d<0?'上移':'下移')}
+ item.ondragstart=e=>e.dataTransfer.setData('text/plain',id);
+ item.ondragover=e=>{e.preventDefault();item.classList.add('drop')};item.ondragleave=()=>item.classList.remove('drop');
+ item.ondrop=e=>{e.preventDefault();move(e.dataTransfer.getData('text/plain'),id)}
+ });
+ const w=wrongs();$('#returnWrong').disabled=!w.length;text('#returnWrong','回看错题　'+w.length);
+}
+function demo(p){
+ const box=$('#demo');box.replaceChildren();
+ const models={iris:['光圈值',['f/2','f/4','f/8','f/16']],motion:['曝光时间',['1/30 秒','1/60 秒','1/125 秒','1/1000 秒']],signal:['感光度',['ISO 100','ISO 200','ISO 400','ISO 800']],ev:['曝光补偿',['−1 EV','0 EV','+1 EV','+2 EV']]};
+ const m=models[p.diagram];
+ if(!m){make('div',box,'记忆提示');make('div',box,p.trap,'big');return}
+ const g=make('div',box),label=make('label',box,m[0]);label.htmlFor='adjust';
+ const slide=make('input',box);slide.type='range';slide.min=0;slide.max=3;slide.value=1;slide.id='adjust';
+ slide.oninput=()=>{let v=+slide.value;label.textContent=m[0]+'　'+m[1][v];
+ let drawing='';
+ if(p.diagram==='iris'){
+ drawing='<circle cx="90" cy="60" r="54" fill="#0b403f" stroke="#9ddbb3" stroke-width="2"/>';
+ for(let i=0;i<8;i++)drawing+='<path d="M90 6 Q130 21 '+(90+44/2**v)+' 60" fill="none" stroke="#9ddbb3" stroke-width="2" transform="rotate('+45*i+' 90 60)"/>';
+ drawing+='<circle cx="90" cy="60" r="'+(44/2**v)+'" fill="#ffd073"/>';
+ }else if(p.diagram==='motion'){
+ for(let i=0;i<11;i++)drawing+='<circle cx="'+(38+i*(11-3.5*v))+'" cy="60" r="22" opacity="'+(.10+.08*i)+'" fill="#ffd073"/>';
+ }else{drawing='<rect x="12" y="8" width="156" height="104" rx="8" fill="#c7f3e3" opacity="'+(.3+.18*v)+'"/><circle cx="126" cy="36" r="14" fill="#ffd073"/><path d="M12 100L63 34L92 85L117 62L168 100V111H12Z" fill="white" opacity="'+(.35+.2*v)+'"/>'}
+ g.innerHTML='<svg aria-hidden="true" viewBox="0 0 180 120">'+drawing+'</svg>';
+ };slide.oninput();make('div',box,'拖动滑块看变化').style.fontSize='12px'
+}
+function show(){
+ menu();const p=lookup(state.now),q=p.quiz,choice=state.picks[p.id],done=choice!==undefined;
+ text('#name',p.name);text('#summary',p.key);text('#tag','第 '+(state.order.indexOf(p.id)+1)+' 节　/　'+(p.objective||'理解与辨析'));
+ text('#extra',(p.example?p.example+'。':'')+p.original);text('#trap','易错点　'+p.original_trap);
+ $('#more').open=state.open;demo(p);text('#test h3',q.question);
+ let grid=$('.options');grid.replaceChildren();
+ q.options.forEach((v,i)=>{
+ let b=act(grid,'','answer',()=>{if(p.id in state.picks)return;state.picks[p.id]=i;if(!(p.id in state.first))state.first[p.id]=i;save();show()});
+ make('b',b,'ABCD'[i]);b.append(document.createTextNode(v));b.disabled=done;
+ if(done&&q.answer===i)b.classList.add('ok');if(done&&choice===i&&i!==q.answer)b.classList.add('bad')});
+ const fb=$('#feedback');fb.replaceChildren();$('#again').hidden=$('.next').hidden=!done;
+ if(done){make('strong',fb,choice===q.answer?'答对了':'答案是 '+'ABCD'[q.answer]);fb.append(document.createTextNode(q.explanation))}
+ const all=ids.every(id=>id in state.picks);$('#result').hidden=!all;
+ if(all)text('#summaryText','首答正确 '+ids.filter(id=>state.first[id]===lookup(id).quiz.answer).length+' / '+ids.length+'　当前待复习 '+wrongs().length+' 项');
+ text('.next',all?(wrongs().length?'复习错题':'回到第一节'):'下一节　→')
+}
+$('#more').ontoggle=()=>{state.open=$('#more').open;save();text('#more summary',state.open?'收起例子与易错点':'展开例子与易错点')};
+$('#again').onclick=()=>{delete state.picks[state.now];save();show()};
+$('.next').onclick=()=>{let a=state.order;const j=a.indexOf(state.now);jump(a.slice(j+1).concat(a.slice(0,j)).find(x=>!(x in state.picks))||wrongs()[0]||a[0])};
+$('#returnWrong').onclick=()=>jump(wrongs()[0]);$('#restore').onclick=()=>{state.order=ids.slice();menu();save()};
+$('#reset').onclick=()=>{if(confirm('清空当前课件的答题记录和章节顺序？')){state=init();save();show()}};
+$('#download').onclick=()=>{const a=document.createElement('a');a.download='progress.json';a.href=URL.createObjectURL(new Blob([JSON.stringify({course:C.title,...state},null,2)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),800)};
+document.title=C.title+' · 启思';text('#title',C.title);show();
+</script></body></html>
